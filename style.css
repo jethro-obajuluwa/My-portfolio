@@ -160,7 +160,7 @@ h1 {
 }
 .tech-label {
   color: #2f6fe4;
-  font-weight: 600;
+  font-weight: bold;
 }
 .tech span:not(.tech-label)::before {
   content: "•";
@@ -209,13 +209,16 @@ h1 {
     display: none;
   }
   .tech {
-    font-size: 12px;
-    font-weight: bold;
+    font-size: 10px;
   }
   .tech span {
     margin-right: 7px;
   }
   .tech span:not(.tech-label)::before {
     margin-right: 7px;
+  }
+  .tech-label {
+    font-weight: bold;
+    font-size: 11px;
   }
 }
