@@ -297,4 +297,8 @@ h1 {
     font-size: 12px;
     padding: 10px 12px;
   }
+  .logo-img {
+    width: 30px;
+    height: 40px;
+  }
 }
