@@ -9,13 +9,17 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
     <nav>
-      <a href="index.html" class="logo"
-        ><span class="brackets">&lt;/&gt;</span> Jethro.</a
+      <a href="index.html" class="logo" aria-label="Jethro"
+        ><span class="brackets">&lt;/&gt;</span>
+        <span class="logo-text">Jethro.</span></a
       >
       <a href="index.html" class="nav-link">Home</a>
       <a href="about.html" class="nav-link">About</a>
@@ -32,6 +36,40 @@
         I build responsive, fast websites and modern e-commerce platforms for
         businesses with clean code and modern design.
       </p>
+      <div class="buttons">
+        <a href="projects.html" class="btn btn-primary">View My Work</a>
+        <a href="resume.html" class="btn btn-outline">Download Resume</a>
+      </div>
+    </section>
+    <div class="photo-wrap">
+      <img src="image/jethro.png" alt="Jethro" class="photo" />
+    </div>
+    <section class="services">
+      <div class="service card">
+        <span class="icon"><i class="fa-solid fa-code"></i> </span>
+        <h3>Web Development</h3>
+        <p>Clean, tailor-made websites built with modern technologies.</p>
+      </div>
+      <div class="service card">
+        <span class="icon"
+          ><i class="fa-solid fa-mobile-screen-button"></i>
+        </span>
+        <h3>Responsive Design</h3>
+        <p>Layouts that look great on phones, tablets, and laptops.</p>
+      </div>
+      <div class="service card">
+        <span class="icon"><i class="fa-solid fa-bolt"></i></span>
+        <h3>Performance</h3>
+        <p>Fast-loading pages for the best user experience.</p>
+      </div>
+      <div class="tech">
+        <span class="tech-label"> TECHNOLOGIES: </span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Git</span>
+        <span>React</span>
+      </div>
     </section>
   </body>
 </html>
