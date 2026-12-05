@@ -309,11 +309,6 @@ h1 {
     padding: 10px 14px;
     text-align: center;
   }
-  .menu-links .nav-link:hover,
-  .menu-links .nav-link:active {
-    box-shadow: none;
-    transform: none;
-  }
   .menu-toggle:checked ~ .menu-links .nav-link {
     animation: fadeUp 0.4s ease backwards;
   }
