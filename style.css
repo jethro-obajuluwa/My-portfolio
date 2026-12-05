@@ -258,7 +258,67 @@ h1 {
     opacity: 1;
   }
 }
-
+.contact {
+  padding: 60px 40px;
+  max-width: 700px;
+}
+.contact h1 {
+  font-size: 56px;
+}
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+  animation: fadeUp 0.8s ease both;
+  animation-delay: 0.4s;
+}
+.contact-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+.contact-item i {
+  color: #2f6fe4;
+  font-size: 18px;
+}
+.contact-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(47, 111, 228, 0.4);
+}
+.contact-photo {
+  width: 260px;
+  position: absolute;
+  top: 150px;
+  right: 100px;
+  width: 320px;
+  padding: 8px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  transform: rotate(-3deg);
+  animation: fadeIn 1s ease both;
+  animation-delay: 0.5s;
+}
+.contact-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+.contact .intro:nth-of-type(2) {
+  animation-delay: 0.35s;
+}
 @media (max-width: 768px) {
   nav {
     padding: 16px 20px;
@@ -370,9 +430,33 @@ h1 {
     font-weight: bold;
     font-size: 11px;
   }
-
   .logo-img {
     width: 40px;
     height: 40px;
+  }
+  .contact {
+    padding: 40px 20px;
+  }
+  .contact h1 {
+    font-size: 40px;
+  }
+  .contact-links {
+    flex-direction: column;
+  }
+  .contact-item {
+    justify-content: center;
+    padding: 14px 20px;
+    font-size: 16px;
+  }
+
+  .contact-img {
+    height: 260px;
+  }
+  .contact-photo {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: 200px;
+    margin: 40px auto 0;
   }
 }
