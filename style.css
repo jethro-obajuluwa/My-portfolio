@@ -126,6 +126,27 @@ h1 {
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }
+.menu-toggle {
+  display: none;
+}
+.menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+.menu-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
 .photo-wrap {
   position: absolute;
   top: 10px;
@@ -233,15 +254,41 @@ h1 {
 
 @media (max-width: 768px) {
   nav {
-    flex-wrap: nowrap;
-    gap: 10px;
-    padding: 16px 6px;
-    overflow-x: auto;
-  }
-  .nav-link {
-    font-size: 10px;
-    white-space: nowrap;
-  }
+  padding: 16px 20px;
+  gap: 10px;
+}
+.hire-btn {
+  order: 2;
+  padding: 8px 14px;
+  font-size: 13px;
+}
+.menu-btn {
+  display: flex;
+  order: 3;
+}
+.menu-links {
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 20px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  min-width: 180px;
+  padding: 12px;
+  background-color: rgba(20, 20, 20, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+}
+.menu-toggle:checked ~ .menu-links {
+  display: flex;
+}
+.menu-links .nav-link {
+  font-size: 15px;
+  padding: 10px 14px;
+  text-align: center;
+}
+  
   .hero {
     padding: 40px 20px;
   }
@@ -264,11 +311,7 @@ h1 {
     font-size: 18px;
     white-space: nowrap;
   }
-  .hire-btn {
-    padding: 8px 12px;
-    font-size: 12px;
-    white-space: nowrap;
-  }
+
   .logo-text {
     display: none;
   }
@@ -285,18 +328,7 @@ h1 {
     font-weight: bold;
     font-size: 11px;
   }
-  .btn {
-    white-space: nowrap;
-    font-size: 14px;
-    padding: 10px 16px;
-    flex: 1;
-    text-align: center;
-  }
-  .buttons {
-    gap: 10px;
-    font-size: 12px;
-    padding: 10px 12px;
-  }
+  
   .logo-img {
     width: 30px;
     height: 30px;
