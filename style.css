@@ -275,6 +275,11 @@ h1 {
     transition: 0.3s;
   }
   .menu-links {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 24px;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -288,15 +293,14 @@ h1 {
     gap: 8px;
     min-width: 180px;
     padding: 12px;
-    background-color: rgba(20, 20, 20, 0.95);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 14px;
   }
   .menu-toggle:checked ~ .menu-links {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
     transform: translateY(0);
+  }
+  .menu-toggle:checked ~ .menu-btn {
     background-color: #2f6fe4;
     border-color: #2f6fe4;
   }
@@ -304,6 +308,11 @@ h1 {
     font-size: 15px;
     padding: 10px 14px;
     text-align: center;
+  }
+  .menu-links .nav-link:hover,
+  .menu-links .nav-link:active {
+    box-shadow: none;
+    transform: none;
   }
   .menu-toggle:checked ~ .menu-links .nav-link {
     animation: fadeUp 0.4s ease backwards;
@@ -326,6 +335,7 @@ h1 {
   .menu-links .nav-link:nth-child(6) {
     animation-delay: 0.3s;
   }
+
   .hero {
     padding: 40px 20px;
   }
