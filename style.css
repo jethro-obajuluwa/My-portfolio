@@ -511,4 +511,12 @@ h1 {
   .about h1 {
     font-size: 40px;
   }
+  .btn {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 8px;
+    font-size: 13px;
+    text-align: center;
+    white-space: nowrap;
+  }
 }
